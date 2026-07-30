@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leve Construir | Tecnologia Construtiva Industrializada</title>
+<meta name="description" content="Tecnologia ICF em concreto armado para construção industrializada sustentável.">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<!-- Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- CSS -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+<div class="container nav-wrapper">
+<a href="#hero" class="logo">
+<div class="logo-icon"><div class="cube"></div></div>
+<div class="logo-info">
+<span class="title">LEVE CONSTRUIR</span>
+<span class="subtitle">Industrialized Concrete Technology</span>
+</div>
+</a>
+<nav class="menu" id="menu">
+<a href="#about" data-i18n="nav.company">Empresa</a>
+<a href="#technology" data-i18n="nav.technology">Tecnologia</a>
+<a href="#performance" data-i18n="nav.performance">Performance</a>
+<a href="#certifications" data-i18n="nav.certifications">Certificações</a>
+<a href="#transfer" data-i18n="nav.transfer">Transferência</a>
+<a href="#leadership" data-i18n="nav.leadership">Equipe</a>
+</nav>
+<div class="language-selector">
+<button class="language active" id="ptBtn">PT</button>
+<button class="language" id="enBtn">EN</button>
+</div>
+<a href="#calculator" class="btn-nav" data-i18n="nav.button">Simular Projeto</a>
+<button class="mobile-btn" id="mobileBtn"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero-section" id="hero">
+<div class="hero-bg-overlay"></div>
+<div class="hero-grid-pattern"></div>
+<div class="container hero-container">
+<div class="hero-content">
+<div class="hero-badge">
+<i data-lucide="shield-check"></i>
+<span data-i18n="hero.badge">Sistema Construtivo Industrializado ICF</span>
+</div>
+<h1 class="hero-title">
+<span data-i18n="hero.title">Engenharia de Precisão para</span>
+<span class="text-gradient" data-i18n="hero.titleHighlight">Cidades Sustentáveis</span>
+</h1>
+<p class="hero-description" data-i18n="hero.description">
+Solução construtiva industrializada de alto desempenho térmico, resistência estrutural comprovada e montagem ultrarrápida.
+</p>
+<div class="hero-actions">
+<a href="#technology" class="btn btn-primary btn-lg">
+<span data-i18n="hero.buttonTech">Explorar Tecnologia ICF</span>
+<i data-lucide="arrow-right"></i>
+</a>
+<a href="#contact" class="btn btn-outline btn-lg">
+
+<i data-lucide="file-text"></i>
+</a>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-card-glass">
+<div class="card-glass-header">
+<span class="status-dot green"></span>
+<span data-i18n="hero.metricsTitle">Painel de Métricas Operacionais</span>
+</div>
+<div class="hero-metrics-grid">
+<div class="metric-item">
+<strong class="metric-value text-green">50%</strong>
+<span data-i18n="hero.metric1">Redução no prazo</span>
+</div>
+<div class="metric-item">
+<strong class="metric-value text-green">&lt;5%</strong>
+<span data-i18n="hero.metric2">Desperdício</span>
+</div>
+<div class="metric-item">
+<strong class="metric-value text-gold">R9,45</strong>
+<span data-i18n="hero.metric3">Resistência térmica</span>
+</div>
+<div class="metric-item">
+<strong class="metric-value text-gold">REI 180</strong>
+<span data-i18n="hero.metric4">Resistência ao fogo</span>
+</div>
+</div>
+<div class="card-glass-footer">
+<i data-lucide="award"></i>
+<span data-i18n="hero.footerCert">Certificações Internacionais</span>
+</div>
+</div>
+</div>
+</div>
+<div class="hero-ticker">
+<div class="container ticker-container">
+<div class="ticker-item">
+<i data-lucide="globe"></i>
+<span data-i18n="hero.ticker1"><strong>1,6 Bilhão</strong> pessoas demandam habitação adequada</span>
+</div>
+<div class="ticker-item">
+<i data-lucide="zap"></i>
+<span data-i18n="hero.ticker2"><strong>40%</strong> energia global vem de edificações</span>
+</div>
+<div class="ticker-item">
+<i data-lucide="thermometer"></i>
+<span data-i18n="hero.ticker3">Climas extremos até <strong>+50°C</strong></span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="about.subtitle">QUEM SOMOS</span>
+<h2 class="section-title" data-i18n="about.title">Liderança em Construção Industrializada</h2>
+<p class="section-desc" data-i18n="about.description">A Leve Construir desenvolve sistemas construtivos industrializados em concreto armado com isolamento permanente ICF.</p>
+</div>
+<div class="about-grid">
+<div class="glass-card about-card">
+<div class="card-icon"><i data-lucide="target"></i></div>
+<span class="card-tag" data-i18n="about.missionTag">MISSÃO</span>
+<h3 data-i18n="about.missionTitle">Industrializar a Construção Civil</h3>
+<p data-i18n="about.missionText">Reduzir prazos, aumentar qualidade e entregar edificações eficientes através de tecnologia comprovada.</p>
+</div>
+<div class="glass-card about-card feature-highlight">
+<div class="card-icon"><i data-lucide="compass"></i></div>
+<span class="card-tag" data-i18n="about.visionTag">VISÃO</span>
+<h3 data-i18n="about.visionTitle">Liderar a Construção Industrializada Global</h3>
+<p data-i18n="about.visionText">Criar um ecossistema industrial de habitação sustentável para diferentes mercados.</p>
+</div>
+</div>
+<div class="specialties-grid">
+<div class="spec-pill"><i data-lucide="building-2"></i><span data-i18n="spec.1">Habitação em larga escala</span></div>
+<div class="spec-pill"><i data-lucide="factory"></i><span data-i18n="spec.2">Industrialização</span></div>
+<div class="spec-pill"><i data-lucide="cpu"></i><span data-i18n="spec.3">Transferência tecnológica</span></div>
+<div class="spec-pill"><i data-lucide="layers"></i><span data-i18n="spec.4">Engenharia estrutural</span></div>
+<div class="spec-pill"><i data-lucide="leaf"></i><span data-i18n="spec.5">Sustentabilidade</span></div>
+</div>
+</div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section comparison-section" id="comparison">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="comp.subtitle">TECNOLOGIA</span>
+<h2 class="section-title" data-i18n="comp.title">Construção Convencional vs Sistema ICF</h2>
+</div>
+<div class="comparison-table glass-card">
+<div class="comparison-header">
+<div data-i18n="comp.col1">Critério</div>
+<div data-i18n="comp.col2">Convencional</div>
+<div data-i18n="comp.col3">Leve Construir ICF</div>
+</div>
+<div class="comparison-row">
+<div data-i18n="comp.row1Label">Desperdício</div>
+<div class="danger" data-i18n="comp.row1Conv">Até 30%</div>
+<div class="success">&lt;5%</div>
+</div>
+<div class="comparison-row">
+<div data-i18n="comp.row2Label">Prazo</div>
+<div class="danger" data-i18n="comp.row2Conv">Longo e variável</div>
+<div class="success" data-i18n="comp.row2Icf">Até 50% menor</div>
+</div>
+<div class="comparison-row">
+<div data-i18n="comp.row3Label">Qualidade</div>
+<div data-i18n="comp.row3Conv">Dependente do canteiro</div>
+<div class="success" data-i18n="comp.row3Icf">Controle industrial</div>
+</div>
+<div class="comparison-row">
+<div data-i18n="comp.row4Label">Eficiência energética</div>
+<div class="danger" data-i18n="comp.row4Conv">Baixa</div>
+<div class="success" data-i18n="comp.row4Icf">Alto desempenho</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TECHNOLOGY ICF -->
+<section class="section tech-section" id="technology">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="tech.subtitle">TECNOLOGIA ICF</span>
+<h2 class="section-title" data-i18n="tech.title">EPS + Concreto Armado Monolítico</h2>
+<p class="section-desc" data-i18n="tech.desc">O EPS funciona como forma permanente e isolamento. A resistência estrutural pertence ao concreto armado interno.</p>
+</div>
+<div class="wall-explorer-grid">
+<div class="wall-diagram glass-card">
+<div class="wall-layer active" data-layer="eps" data-i18n="tech.layer1">EPS EXTERNO</div>
+<div class="wall-layer" data-layer="concrete" data-i18n="tech.layer2">CONCRETO ARMADO</div>
+<div class="wall-layer" data-layer="internal" data-i18n="tech.layer3">EPS INTERNO</div>
+</div>
+<div class="layer-information glass-card">
+<div class="layer-info active" id="layer-info-eps">
+<h3 data-i18n="tech.infoEpsTitle">EPS Externo</h3>
+<p data-i18n="tech.infoEpsText">Isolamento térmico contínuo eliminando pontes térmicas.</p>
+</div>
+<div class="layer-info" id="layer-info-concrete">
+<h3 data-i18n="tech.infoConcTitle">Núcleo Estrutural</h3>
+<p data-i18n="tech.infoConcText">Concreto armado responsável pela resistência da edificação.</p>
+</div>
+<div class="layer-info" id="layer-info-internal">
+<h3 data-i18n="tech.infoIntTitle">EPS Interno</h3>
+<p data-i18n="tech.infoIntText">Conforto acústico e acabamento interno.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process-section">
+<div class="container">
+<h2 class="section-title text-center" data-i18n="process.title">Sequência Construtiva</h2>
+<div class="process-grid">
+<div class="step-card">
+<span>01</span>
+<h3 data-i18n="process.step1Title">Fundação</h3>
+<p data-i18n="process.step1Text">Radier ou sapata estrutural.</p>
+</div>
+<div class="step-card">
+<span>02</span>
+<h3 data-i18n="process.step2Title">Montagem ICF</h3>
+<p data-i18n="process.step2Text">Encaixe das formas EPS.</p>
+</div>
+<div class="step-card">
+<span>03</span>
+<h3 data-i18n="process.step3Title">Armadura</h3>
+<p data-i18n="process.step3Text">Instalação do aço estrutural.</p>
+</div>
+<div class="step-card highlight">
+<span>04</span>
+<h3 data-i18n="process.step4Title">Concretagem</h3>
+<p data-i18n="process.step4Text">Formação do núcleo monolítico.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PERFORMANCE -->
+<section class="section performance-section" id="performance">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="perf.subtitle">DESEMPENHO</span>
+<h2 class="section-title" data-i18n="perf.title">Eficiência térmica, segurança e sustentabilidade</h2>
+<p class="section-desc" data-i18n="perf.desc">Sistema desenvolvido para alto desempenho energético e conforto em diferentes climas.</p>
+</div>
+<div class="performance-grid">
+<div class="glass-card metric-card">
+<strong>R 8,70</strong>
+<h3 data-i18n="perf.card1Title">Parede ICF</h3>
+<p data-i18n="perf.card1Text">Alto isolamento térmico sem pontes térmicas.</p>
+</div>
+<div class="glass-card metric-card">
+<strong>REI 180</strong>
+<h3 data-i18n="perf.card2Title">Resistência ao fogo</h3>
+<p data-i18n="perf.card2Text">Proteção passiva através do concreto armado.</p>
+</div>
+<div class="glass-card metric-card">
+<strong>50%</strong>
+<h3 data-i18n="perf.card3Title">Economia energética</h3>
+<p data-i18n="perf.card3Text">Menor necessidade de climatização.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section cert-section" id="certifications">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="cert.subtitle">CERTIFICAÇÕES</span>
+<h2 class="section-title" data-i18n="cert.title">Validação técnica internacional</h2>
+</div>
+<div class="cert-grid">
+<div class="cert-card glass-card">
+<h3>ETA</h3>
+<p data-i18n="cert.eta">European Technical Assessment - Alemanha.</p>
+</div>
+<div class="cert-card glass-card">
+<h3>CSTB</h3>
+<p data-i18n="cert.cstb">Avaliação técnica francesa.</p>
+</div>
+<div class="cert-card glass-card">
+<h3>FDES</h3>
+<p data-i18n="cert.fdes">Análise ambiental EN15804.</p>
+</div>
+<div class="cert-card glass-card">
+<h3>PASSIVHAUS</h3>
+<p data-i18n="cert.passivhaus">Eficiência energética extrema.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="section calculator-section" id="calculator">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="calc.subtitle">SIMULAÇÃO</span>
+<h2 class="section-title" data-i18n="calc.title">Impacto do sistema ICF no empreendimento</h2>
+</div>
+<div class="calculator glass-card">
+<div class="calc-input">
+<label data-i18n="calc.label">Quantidade de unidades</label>
+<input type="range" id="housing-units" min="50" max="5000" value="500" step="50">
+<strong id="housing-units-val">500 unidades</strong>
+</div>
+<div class="calc-results">
+<div>
+<span data-i18n="calc.res1">Tempo economizado</span>
+<strong id="res-months">12 meses</strong>
+</div>
+<div>
+<span data-i18n="calc.res2">Resíduos evitados</span>
+<strong id="res-waste">3.750 toneladas</strong>
+</div>
+<div>
+<span data-i18n="calc.res3">Economia HVAC</span>
+<strong id="res-hvac">45%</strong>
+</div>
+<div>
+<span data-i18n="calc.res4">CO₂ evitado</span>
+<strong id="res-co2">18.500 toneladas</strong>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TRANSFER -->
+<section class="section transfer-section" id="transfer">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="trans.subtitle">MODELO INDUSTRIAL</span>
+<h2 class="section-title" data-i18n="trans.title">Implantação de fábricas locais</h2>
+</div>
+<div class="timeline">
+<div class="timeline-item">
+<span>01</span>
+<h3 data-i18n="trans.step1Title">Planejamento</h3>
+<p data-i18n="trans.step1Text">Análise técnica e definição industrial.</p>
+</div>
+<div class="timeline-item">
+<span>02</span>
+<h3 data-i18n="trans.step2Title">Implantação</h3>
+<p data-i18n="trans.step2Text">Instalação da fábrica.</p>
+</div>
+<div class="timeline-item">
+<span>03</span>
+<h3 data-i18n="trans.step3Title">Treinamento</h3>
+<p data-i18n="trans.step3Text">Capacitação das equipes locais.</p>
+</div>
+<div class="timeline-item">
+<span>04</span>
+<h3 data-i18n="trans.step4Title">Produção</h3>
+<p data-i18n="trans.step4Text">Escala industrial.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- UAE -->
+<section class="section uae-section">
+<div class="container">
+<div class="uae-card glass-card">
+<span class="sub-title" data-i18n="uae.subtitle">FOCO GLOBAL</span>
+<h2 data-i18n="uae.title">Emirados Árabes Unidos</h2>
+<p data-i18n="uae.desc">Solução preparada para clima extremo, alta eficiência energética e metas Net Zero.</p>
+<div class="uae-grid">
+<div>
+<i data-lucide="thermometer"></i>
+<h3 data-i18n="uae.box1">Clima extremo</h3>
+</div>
+<div>
+<i data-lucide="factory"></i>
+<h3 data-i18n="uae.box2">Escalabilidade</h3>
+</div>
+<div>
+<i data-lucide="leaf"></i>
+<h3 data-i18n="uae.box3">Sustentabilidade</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LEADERSHIP (Atualizado com ceo.jpg e operations.jpg) -->
+<section class="section leadership-section" id="leadership">
+<div class="container">
+<div class="section-header text-center">
+<span class="sub-title" data-i18n="lead.subtitle">EQUIPE</span>
+<h2 class="section-title" data-i18n="lead.title">Liderança executiva</h2>
+</div>
+<div class="leaders-grid">
+<div class="leader-card glass-card">
+<img src="assets/ceo.jpg" alt="CEO" class="leader-photo">
+<h3 data-i18n="lead.ceoTitle">CEO</h3>
+<p data-i18n="lead.ceoText">Estratégia e expansão internacional.</p>
+</div>
+<div class="leader-card glass-card">
+<img src="assets/operations.jpg" alt="Operações" class="leader-photo">
+<h3 data-i18n="lead.cooTitle">Operações</h3>
+<p data-i18n="lead.cooText">Gestão técnica e industrial.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+<div class="container">
+<div class="contact-box glass-card">
+<h2 data-i18n="contact.title">Entre em contato</h2>
+<p data-i18n="contact.desc">Solicite apresentação técnica e dossiê completo.</p>
+<div class="contact-actions">
+<a href="https://wa.me/SEUNUMERO" target="_blank" class="contact-icon-btn whatsapp" aria-label="WhatsApp">
+<i data-lucide="message-circle"></i>
+<span>WhatsApp</span>
+</a>
+<a href="mailto:contato@leveicf.com.br" class="contact-icon-btn email" aria-label="E-mail">
+<i data-lucide="mail"></i>
+<span>E-mail</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p data-i18n="footer.copy">© 2026 Leve Construir. Todos os direitos reservados.</p>
+</div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="translations.js"></script>
+<script src="app.js"></script>
+<script>
+lucide.createIcons();
+</script>
+</body>
+</html>
